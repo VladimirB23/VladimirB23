@@ -6,7 +6,7 @@
   <a href="https://t.me/bystrov2123">
   <img src="https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white&style=for-the-badge" alt="Telegram Badge"/>
   </a>
-  <a href="https://vk.com/judge_cat">
+  <a href="https://vk.com/bystrov2123">
   <img src="https://img.shields.io/badge/VK-blue?logo=VK&logoColor=white&style=for-the-badge"/>
   </a>
 </div>
