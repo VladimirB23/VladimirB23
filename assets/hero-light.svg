@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+<title id="t">Vladimir Bystrov, BI and business analyst</title>
+<desc id="d">Data analyst, BI analyst, business analyst, alpinist. Career drawn as a climbing route: finance degree in 2016, insurance and banking from 2019, Karpov.courses in 2024, business analyst in 2026, next checkpoint senior analyst, and the route goes on.</desc>
+<defs>
+  <clipPath id="c0"><rect class="clip0" x="40" y="90" width="148.5" height="34"/></clipPath>
+  <clipPath id="c1"><rect class="clip1" x="40" y="90" width="119.2" height="34"/></clipPath>
+  <clipPath id="c2"><rect class="clip2" x="40" y="90" width="201.9" height="34"/></clipPath>
+  <clipPath id="c3"><rect class="clip3" x="40" y="90" width="91.9" height="34"/></clipPath>
+  <linearGradient id="fadeLine" gradientUnits="userSpaceOnUse" x1="846" y1="0" x2="968" y2="0">
+    <stop offset="0" stop-color="#0969DA" stop-opacity=".55"/><stop offset="1" stop-color="#0969DA" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fadeArea" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="968" y2="0">
+    <stop offset="0.874" stop-color="#0969DA" stop-opacity="0.07"/><stop offset="1" stop-color="#0969DA" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: Bahnschrift, 'DIN Alternate', 'DIN Next', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif; fill: #1F2328; }
+  .name { font-size: 56px; font-weight: 600; letter-spacing: -0.5px; }
+  .role { font-size: 26px; }
+  .label { font-size: 17px; font-weight: 600; }
+  .year { font-size: 14px; fill: #59636E; font-variant-numeric: tabular-nums; }
+  .summit-label { font-size: 17px; font-weight: 600; fill: #CF222E; }
+  .route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.8s cubic-bezier(.45,.05,.35,1) .15s forwards; }
+  .area { opacity: 0; animation: fade 1.2s ease .6s forwards; }
+  .stage { opacity: 0; animation: rise .5s ease-out forwards; }
+  .future { opacity: 0; animation: fade .8s ease 1.90s forwards; }
+  .flag { opacity: 0; transform-box: fill-box; transform-origin: 0% 100%; animation: flag .6s ease-out 2.40s forwards; }
+  .beyond { opacity: 0; animation: fade 1s ease 2.90s forwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; opacity: 0; animation: pulse 2.4s ease-out 2.60s infinite; }
+  .intro { opacity: 0; animation: fade .7s ease forwards; }
+  .carets { animation: blink 1s steps(1) infinite; }
+  .role-static { display: none; }
+  .clip0 { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0); animation: tw0 12.8s 0.6s infinite; }
+  .caret0 { opacity: 0; animation: cu0 12.8s 0.6s infinite; }
+  @keyframes tw0 {  0.000% { transform: scaleX(0); animation-timing-function: steps(12, end); } 7.031% { transform: scaleX(1); animation-timing-function: linear; } 19.531% { transform: scaleX(1); animation-timing-function: steps(12, end); } 22.656%, 100% { transform: scaleX(0); } }
+  @keyframes cu0 {  0.000% { opacity: 1; transform: translateX(0); animation-timing-function: steps(12, end); } 7.031% { opacity: 1; transform: translateX(144.5px); animation-timing-function: linear; } 19.531% { opacity: 1; transform: translateX(144.5px); animation-timing-function: steps(12, end); } 22.656% { opacity: 1; transform: translateX(0); } 24.922% { opacity: 1; transform: translateX(0); } 25.000%, 100% { opacity: 0; transform: translateX(0); } }
+  .clip1 { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0); animation: tw1 12.8s 0.6s infinite; }
+  .caret1 { opacity: 0; animation: cu1 12.8s 0.6s infinite; }
+  @keyframes tw1 { 0% { transform: scaleX(0); } 25.000% { transform: scaleX(0); animation-timing-function: steps(10, end); } 32.031% { transform: scaleX(1); animation-timing-function: linear; } 44.531% { transform: scaleX(1); animation-timing-function: steps(10, end); } 47.656%, 100% { transform: scaleX(0); } }
+  @keyframes cu1 { 0%, 24.922% { opacity: 0; transform: translateX(0); } 25.000% { opacity: 1; transform: translateX(0); animation-timing-function: steps(10, end); } 32.031% { opacity: 1; transform: translateX(115.2px); animation-timing-function: linear; } 44.531% { opacity: 1; transform: translateX(115.2px); animation-timing-function: steps(10, end); } 47.656% { opacity: 1; transform: translateX(0); } 49.922% { opacity: 1; transform: translateX(0); } 50.000%, 100% { opacity: 0; transform: translateX(0); } }
+  .clip2 { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0); animation: tw2 12.8s 0.6s infinite; }
+  .caret2 { opacity: 0; animation: cu2 12.8s 0.6s infinite; }
+  @keyframes tw2 { 0% { transform: scaleX(0); } 50.000% { transform: scaleX(0); animation-timing-function: steps(16, end); } 57.031% { transform: scaleX(1); animation-timing-function: linear; } 69.531% { transform: scaleX(1); animation-timing-function: steps(16, end); } 72.656%, 100% { transform: scaleX(0); } }
+  @keyframes cu2 { 0%, 49.922% { opacity: 0; transform: translateX(0); } 50.000% { opacity: 1; transform: translateX(0); animation-timing-function: steps(16, end); } 57.031% { opacity: 1; transform: translateX(197.9px); animation-timing-function: linear; } 69.531% { opacity: 1; transform: translateX(197.9px); animation-timing-function: steps(16, end); } 72.656% { opacity: 1; transform: translateX(0); } 74.922% { opacity: 1; transform: translateX(0); } 75.000%, 100% { opacity: 0; transform: translateX(0); } }
+  .clip3 { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0); animation: tw3 12.8s 0.6s infinite; }
+  .caret3 { opacity: 0; animation: cu3 12.8s 0.6s infinite; }
+  @keyframes tw3 { 0% { transform: scaleX(0); } 75.000% { transform: scaleX(0); animation-timing-function: steps(8, end); } 82.031% { transform: scaleX(1); animation-timing-function: linear; } 94.531% { transform: scaleX(1); animation-timing-function: steps(8, end); } 97.656%, 100% { transform: scaleX(0); } }
+  @keyframes cu3 { 0%, 74.922% { opacity: 0; transform: translateX(0); } 75.000% { opacity: 1; transform: translateX(0); animation-timing-function: steps(8, end); } 82.031% { opacity: 1; transform: translateX(87.9px); animation-timing-function: linear; } 94.531% { opacity: 1; transform: translateX(87.9px); animation-timing-function: steps(8, end); } 97.656% { opacity: 1; transform: translateX(0); } 99.922% { opacity: 1; transform: translateX(0); } 100.000%, 100% { opacity: 0; transform: translateX(0); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes flag { from { opacity: 0; transform: scaleY(.2); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0% { opacity: .9; transform: scale(1); } 80%, 100% { opacity: 0; transform: scale(2.8); } }
+  @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .route { animation: none; stroke-dashoffset: 0; }
+    .area, .stage, .future, .flag, .beyond, .intro { animation: none; opacity: 1; }
+    .pulse { animation: none; opacity: 0; }
+    .typewriter { display: none; }
+    .role-static { display: inline; }
+  }
+</style>
+<g fill="none" stroke="#D1D9E0" stroke-width="1">
+  <path d="M895.3 80.0 C895.1 87.3 889.0 95.4 881.5 101.6 C874.1 107.8 862.1 115.8 850.6 117.2 C839.0 118.6 823.0 114.1 812.1 110.0 C801.2 105.8 789.1 99.3 785.2 92.4 C781.3 85.5 784.7 76.0 788.7 68.4 C792.8 60.9 799.3 50.9 809.4 47.1 C819.6 43.3 837.6 43.9 849.8 45.7 C862.0 47.4 875.1 52.1 882.7 57.8 C890.2 63.5 895.5 72.7 895.3 80.0 Z"/><path d="M951.8 80.0 C952.5 94.6 941.9 114.9 926.1 124.8 C910.3 134.8 879.9 138.0 857.0 139.8 C834.0 141.6 808.7 141.5 788.3 135.5 C767.9 129.6 741.5 116.6 734.6 103.8 C727.8 91.0 738.0 72.2 747.0 59.0 C756.0 45.8 770.0 31.9 788.5 24.7 C807.1 17.5 836.0 13.6 858.3 15.7 C880.5 17.8 906.6 26.5 922.2 37.2 C937.8 47.9 951.2 65.4 951.8 80.0 Z"/><path d="M995.7 80.0 C998.0 101.5 992.1 131.6 970.9 148.2 C949.6 164.7 904.3 175.1 868.2 179.1 C832.1 183.1 782.9 183.3 754.3 172.2 C725.6 161.1 708.5 133.8 696.3 112.5 C684.0 91.1 670.5 64.2 680.7 44.0 C690.9 23.8 726.2 2.5 757.6 -8.6 C789.0 -19.7 835.9 -27.4 869.2 -22.8 C902.5 -18.2 936.1 1.9 957.2 19.0 C978.2 36.1 993.4 58.5 995.7 80.0 Z"/><path d="M1071.2 80.0 C1071.6 111.2 1053.4 153.1 1020.8 174.2 C988.3 195.2 924.4 202.3 875.9 206.4 C827.4 210.5 770.5 211.9 729.6 198.7 C688.7 185.5 647.2 155.1 630.5 127.3 C613.7 99.6 611.1 58.5 629.1 32.3 C647.0 6.2 697.2 -16.1 738.3 -29.3 C779.5 -42.5 829.4 -49.8 876.1 -47.0 C922.8 -44.3 986.1 -34.2 1018.6 -13.0 C1051.1 8.2 1070.8 48.8 1071.2 80.0 Z"/>
+</g>
+<path class="area" d="M36 304 L36 292 L70 284 L79 283 L88 280 L97 274 L107 271 L116 268 L125 268 L134 266 L143 262 L152 259 L161 262 L171 268 L180 274 L189 273 L198 266 L207 261 L216 258 L225 257 L235 253 L244 249 L253 247 L262 246 L271 243 L280 240 L289 235 L299 232 L308 233 L317 237 L326 241 L335 240 L344 233 L353 230 L363 225 L372 226 L381 221 L390 212 L399 204 L408 200 L417 200 L427 201 L436 201 L445 200 L454 198 L463 197 L472 196 L481 196 L491 194 L500 191 L509 190 L518 189 L527 185 L536 177 L545 169 L555 162 L564 158 L573 160 L582 160 L591 159 L600 157 L609 156 L619 159 L628 158 L637 154 L646 150 L655 146 L664 140 L673 134 L682 130 L691 127 L701 126 L710 123 L719 119 L728 116 L737 117 L746 118 L755 119 L764 114 L773 107 L782 99 L791 94 L801 90 L810 85 L819 81 L828 76 L837 72 L846 70 L868 86 L886 91 L904 84 L924 70 L946 58 L968 46 L968 304 Z" fill="url(#fadeArea)"/>
+<path d="M30 304 L970 304" stroke="#D1D9E0" stroke-width="1"/>
+<g class="intro">
+  <text x="40" y="78" class="name">Vladimir Bystrov</text>
+  <text x="42" y="116" class="role role-static">BI and business analyst</text>
+</g>
+<g class="typewriter">
+  <g clip-path="url(#c0)"><text x="42" y="116" class="role">Data analyst</text></g>
+  <g clip-path="url(#c1)"><text x="42" y="116" class="role">BI analyst</text></g>
+  <g clip-path="url(#c2)"><text x="42" y="116" class="role">Business analyst</text></g>
+  <g clip-path="url(#c3)"><text x="42" y="116" class="role">Alpinist</text></g>
+  <g class="carets">
+  <rect class="caret0" x="45" y="94" width="2.5" height="27" fill="#0969DA"/>
+  <rect class="caret1" x="45" y="94" width="2.5" height="27" fill="#0969DA"/>
+  <rect class="caret2" x="45" y="94" width="2.5" height="27" fill="#0969DA"/>
+  <rect class="caret3" x="45" y="94" width="2.5" height="27" fill="#0969DA"/>
+  </g>
+</g>
+<path class="future" d="M646 150 L655 146 L664 140 L673 134 L682 130 L691 127 L701 126 L710 123 L719 119 L728 116 L737 117 L746 118 L755 119 L764 114 L773 107 L782 99 L791 94 L801 90 L810 85 L819 81 L828 76 L837 72 L846 70" fill="none" stroke="#0969DA" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round"/>
+<path class="beyond" d="M846 70 L868 86 L886 91 L904 84 L924 70 L946 58 L968 46" fill="none" stroke="url(#fadeLine)" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+<path class="route" pathLength="1" d="M70 284 L79 283 L88 280 L97 274 L107 271 L116 268 L125 268 L134 266 L143 262 L152 259 L161 262 L171 268 L180 274 L189 273 L198 266 L207 261 L216 258 L225 257 L235 253 L244 249 L253 247 L262 246 L271 243 L280 240 L289 235 L299 232 L308 233 L317 237 L326 241 L335 240 L344 233 L353 230 L363 225 L372 226 L381 221 L390 212 L399 204 L408 200 L417 200 L427 201 L436 201 L445 200 L454 198 L463 197 L472 196 L481 196 L491 194 L500 191 L509 190 L518 189 L527 185 L536 177 L545 169 L555 162 L564 158 L573 160 L582 160 L591 159 L600 157 L609 156 L619 159 L628 158 L637 154 L646 150" fill="none" stroke="#0969DA" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="future">
+  <text x="846" y="330" text-anchor="middle" class="year">next</text>
+  <path d="M846 304 L846 310" stroke="#59636E" stroke-width="1"/>
+  <text x="832" y="74" text-anchor="end" class="summit-label">Senior analyst</text>
+</g>
+<g class="flag">
+  <path d="M846 70 L846 36" stroke="#1F2328" stroke-width="2"/>
+  <path d="M847 36 L870 43 L847 50 Z" fill="#CF222E"/>
+</g>
+  <g class="stage" style="animation-delay:0.15s">
+    <path d="M60 285 L70 271 L80 285 Z" fill="#1F2328"/><path d="M66.5 285 L70 279 L73.5 285 Z" fill="#FFFFFF"/>
+    <text x="70" y="262" text-anchor="middle" class="label">Finance degree</text>
+  </g>
+  <text x="70" y="330" text-anchor="middle" class="year">2016</text>
+  <path d="M70 304 L70 310" stroke="#59636E" stroke-width="1"/>
+  <g class="stage" style="animation-delay:0.75s">
+    <path d="M252 247 L262 233 L272 247 Z" fill="#1F2328"/><path d="M258.5 247 L262 241 L265.5 247 Z" fill="#FFFFFF"/>
+    <text x="262" y="224" text-anchor="middle" class="label">Insurance and banking</text>
+  </g>
+  <text x="262" y="330" text-anchor="middle" class="year">2019</text>
+  <path d="M262 304 L262 310" stroke="#59636E" stroke-width="1"/>
+  <g class="stage" style="animation-delay:1.35s">
+    <path d="M444 199 L454 185 L464 199 Z" fill="#1F2328"/><path d="M450.5 199 L454 193 L457.5 199 Z" fill="#FFFFFF"/>
+    <text x="454" y="176" text-anchor="middle" class="label">Karpov.courses</text>
+  </g>
+  <text x="454" y="330" text-anchor="middle" class="year">2024</text>
+  <path d="M454 304 L454 310" stroke="#59636E" stroke-width="1"/>
+  <g class="stage" style="animation-delay:1.95s">
+    <circle class="pulse" cx="646" cy="150" r="7" fill="none" stroke="#0969DA" stroke-width="2"/><circle cx="646" cy="150" r="6" fill="#0969DA"/>
+    <text x="646" y="122" text-anchor="middle" class="label">Business analyst</text>
+  </g>
+  <text x="646" y="330" text-anchor="middle" class="year">2026</text>
+  <path d="M646 304 L646 310" stroke="#59636E" stroke-width="1"/>
+</svg>
